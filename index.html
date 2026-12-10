@@ -1,111 +1,559 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WDD 130 | Heitor Ribeiro</title>
 
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f4;
-            color: #222;
-        }
+    <title>Heitor Ribeiro | Tech Portfolio</title>
 
-        header {
-            background-color: #1f4e79;
-            color: white;
-            text-align: center;
-            padding: 40px 20px;
-        }
-
-        header h1 {
-            margin: 0;
-            font-size: 2.5rem;
-        }
-
-        header p {
-            margin-top: 10px;
-            font-size: 1.1rem;
-        }
-
-        main {
-            max-width: 900px;
-            margin: 40px auto;
-            padding: 20px;
-        }
-
-        .card {
-            background-color: white;
-            padding: 25px;
-            margin-bottom: 25px;
-            border-radius: 10px;
-            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
-        }
-
-        h2 {
-            color: #1f4e79;
-        }
-
-        ul {
-            padding-left: 20px;
-        }
-
-        a {
-            color: #1f4e79;
-            text-decoration: none;
-            font-weight: bold;
-        }
-
-        a:hover {
-            text-decoration: underline;
-        }
-
-        footer {
-            text-align: center;
-            padding: 20px;
-            background-color: #222;
-            color: white;
-            margin-top: 40px;
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header>
-        <h1>WDD 130</h1>
-        <p>Web Fundamentals | Heitor Ribeiro</p>
+    <!-- HEADER / NAVIGATION -->
+
+    <header class="site-header">
+
+        <div class="brand">
+
+            <img
+                src="images/logo.png"
+                alt="Heitor Ribeiro HR logo"
+                class="logo"
+            >
+
+            <div class="brand-text">
+                <h1>Heitor Ribeiro</h1>
+                <p>Cybersecurity Student & Web Developer</p>
+            </div>
+
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="about.html">About Me</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
     </header>
+
 
     <main>
 
-        <section class="card">
-            <h2>Welcome</h2>
-            <p>
-                Welcome to my WDD 130 website. This site contains the projects
-                and assignments I have worked on throughout the course.
-            </p>
+        <!-- HERO -->
+
+        <section class="hero">
+
+            <img
+                src="images/Laptop.png"
+                alt=""
+                class="hero-background"
+            >
+
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    STUDENT • BUILDER • EXPLORER
+                </p>
+
+                <h2>
+                    HEITOR <span>RIBEIRO</span>
+                </h2>
+
+                <h3>
+                    Cybersecurity Student & Web Developer
+                </h3>
+
+                <p>
+                    Building skills in cybersecurity, coding,
+                    networking, and web development. This portfolio
+                    showcases my class projects, skills, and progress.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="button">
+                        View My Projects
+                    </a>
+
+                    <a href="about.html" class="button button-outline">
+                        About Me
+                    </a>
+
+                </div>
+
+            </div>
+
         </section>
 
-        <section class="card">
-            <h2>My Projects</h2>
 
-            <ul>
-                <li><a href="wwr/">White Water Rafting Website</a></li>
-                <li><a href="gallery/">Gallery</a></li>
-                <li><a href="apostle_spotlight/">Apostle Spotlight</a></li>
-                <li><a href="prophet_cards/">Prophet Cards</a></li>
-                <li><a href="signup/">Signup Page</a></li>
-            </ul>
+        <!-- FEATURED PROJECTS -->
+
+        <section class="projects-section" id="projects">
+
+            <div class="section-heading">
+
+                <h2>
+                    Featured <span>Projects</span>
+                </h2>
+
+                <p>
+                    Class work and major projects from WDD 130.
+                </p>
+
+            </div>
+
+
+            <div class="project-grid">
+
+                <!-- ICE -->
+
+                <article class="project-card">
+
+                    <img
+                        src="images/ice_logo.png"
+                        alt="ICE In-Class Exercises project"
+                    >
+
+                    <div class="project-content">
+
+                        <h3>ICE</h3>
+
+                        <p>
+                            In-Class Exercises where I practice HTML,
+                            CSS, layouts, grids, and other web
+                            development concepts.
+                        </p>
+
+                        <a href="ice.html" class="button">
+                            View ICE Challenges
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- WWR -->
+
+                <article class="project-card">
+
+                    <img
+                        src="images/wwr_logo.png"
+                        alt="White Water Rafting website project"
+                    >
+
+                    <div class="project-content">
+
+                        <h3>White Water Rafting</h3>
+
+                        <p>
+                            A full website project created while
+                            learning page structure, styling,
+                            navigation, and layout.
+                        </p>
+
+                        <a href="wwr/index.html" class="button">
+                            View WWR Project
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- TECH SKILLS -->
+
+        <section class="skills-section" id="skills">
+
+            <div class="section-heading">
+
+                <h2>
+                    Tech <span>Skills</span>
+                </h2>
+
+                <p>
+                    Tools and technologies I am learning and building with.
+                </p>
+
+            </div>
+
+
+            <div class="skills-layout">
+
+                <div class="skills-grid">
+
+                    <div class="skill-card">
+
+                        <div class="icon-box">
+                            <img
+                                src="images/html.png"
+                                alt="HTML icon"
+                                class="skill-icon"
+                            >
+                        </div>
+
+                        <h3>HTML</h3>
+                        <p>Structure</p>
+
+                    </div>
+
+
+                    <div class="skill-card">
+
+                        <div class="icon-box">
+                            <img
+                                src="images/css.png"
+                                alt="CSS icon"
+                                class="skill-icon"
+                            >
+                        </div>
+
+                        <h3>CSS</h3>
+                        <p>Styling</p>
+
+                    </div>
+
+
+                    <div class="skill-card">
+
+                        <div class="icon-box">
+                            <img
+                                src="images/python.png"
+                                alt="Python icon"
+                                class="skill-icon"
+                            >
+                        </div>
+
+                        <h3>Python</h3>
+                        <p>Programming</p>
+
+                    </div>
+
+
+                    <div class="skill-card">
+
+                        <div class="icon-box">
+                            <img
+                                src="images/git.png"
+                                alt="Git icon"
+                                class="skill-icon"
+                            >
+                        </div>
+
+                        <h3>Git</h3>
+                        <p>Version Control</p>
+
+                    </div>
+
+
+                    <div class="skill-card">
+
+                        <div class="icon-box">
+                            <img
+                                src="images/networking.png"
+                                alt="Networking icon"
+                                class="skill-icon"
+                            >
+                        </div>
+
+                        <h3>Networking</h3>
+                        <p>Foundations</p>
+
+                    </div>
+
+
+                    <div class="skill-card">
+
+                        <div class="icon-box">
+                            <img
+                                src="images/cybersecurity-icon.png"
+                                alt="Cybersecurity icon"
+                                class="skill-icon"
+                            >
+                        </div>
+
+                        <h3>Cybersecurity</h3>
+                        <p>Learning</p>
+
+                    </div>
+
+
+                    <div class="skill-card">
+
+                        <div class="icon-box">
+                            <img
+                                src="images/web.png"
+                                alt="Web design icon"
+                                class="skill-icon"
+                            >
+                        </div>
+
+                        <h3>Web Design</h3>
+                        <p>Responsive</p>
+
+                    </div>
+
+
+                    <div class="skill-card">
+
+                        <div class="icon-box">
+                            <img
+                                src="images/database.png"
+                                alt="Database icon"
+                                class="skill-icon"
+                            >
+                        </div>
+
+                        <h3>Databases</h3>
+                        <p>Basics</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT ME -->
+
+        <section class="about-section">
+
+            <div class="section-heading">
+
+                <h2>
+                    About <span>Me</span>
+                </h2>
+
+                <p>
+                    My story, background, and goals.
+                </p>
+
+            </div>
+
+
+            <div class="about-layout">
+
+                <div class="about-photo">
+
+                    <!-- IMAGE NEEDED -->
+
+                    <div class="image-placeholder">
+                        about-photo.png
+                    </div>
+
+                </div>
+
+
+                <div class="about-text">
+
+                    <p>
+                        I am a student passionate about technology,
+                        cybersecurity, web development, and learning
+                        how different systems work.
+                    </p>
+
+                    <p>
+                        I am building my skills through college projects
+                        and hands-on practice while preparing for a
+                        career in technology.
+                    </p>
+
+                    <a href="about.html" class="button button-outline">
+                        Read More About Me
+                    </a>
+
+                </div>
+
+
+                <div class="journey-visual">
+
+                    <!-- IMAGE NEEDED -->
+
+                    <div class="image-placeholder">
+                        journey-map.png
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CURRENT LEARNING -->
+
+        <section class="learning-section">
+
+            <div class="section-heading">
+
+                <h2>
+                    Current <span>Learning</span>
+                </h2>
+
+                <p>
+                    Areas I am currently developing.
+                </p>
+
+            </div>
+
+
+            <div class="learning-grid">
+
+                <div class="learning-item">
+
+                    <h3>HTML & CSS</h3>
+
+                    <div class="progress-bar">
+                        <div class="progress progress-html"></div>
+                    </div>
+
+                </div>
+
+
+                <div class="learning-item">
+
+                    <h3>Python</h3>
+
+                    <div class="progress-bar">
+                        <div class="progress progress-python"></div>
+                    </div>
+
+                </div>
+
+
+                <div class="learning-item">
+
+                    <h3>Web Design</h3>
+
+                    <div class="progress-bar">
+                        <div class="progress progress-web"></div>
+                    </div>
+
+                </div>
+
+
+                <div class="learning-item">
+
+                    <h3>Networking</h3>
+
+                    <div class="progress-bar">
+                        <div class="progress progress-network"></div>
+                    </div>
+
+                </div>
+
+
+                <div class="learning-item">
+
+                    <h3>WDD 130</h3>
+
+                    <div class="progress-bar">
+                        <div class="progress progress-wdd"></div>
+                    </div>
+
+                </div>
+
+
+                <div class="learning-item">
+
+                    <h3>Cybersecurity</h3>
+
+                    <div class="progress-bar">
+                        <div class="progress progress-cyber"></div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+
+        <section class="contact-section" id="contact">
+
+            <div class="section-heading">
+
+                <h2>
+                    Get In <span>Touch</span>
+                </h2>
+
+                <p>
+                    Send me feedback or a message.
+                </p>
+
+            </div>
+
+
+            <form>
+
+                <label for="name">Name</label>
+                <input type="text" id="name">
+
+                <label for="email">Email</label>
+                <input type="email" id="email">
+
+                <label for="message">Message</label>
+                <textarea id="message"></textarea>
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
         </section>
 
     </main>
 
+
+    <!-- FOOTER -->
+
     <footer>
-        <p>&copy; 2026 Heitor Ribeiro | WDD 130</p>
+
+        <div class="footer-brand">
+
+            <img
+                src="images/logo.png"
+                alt="HR logo"
+            >
+
+            <div>
+
+                <h2>Heitor Ribeiro</h2>
+
+                <p>
+                    Cybersecurity Student • Web Developer
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <a href="index.html">Home</a>
+            <a href="#projects">Projects</a>
+            <a href="about.html">About Me</a>
+            <a href="#contact">Contact</a>
+
+        </div>
+
     </footer>
 
 </body>
+
 </html>
