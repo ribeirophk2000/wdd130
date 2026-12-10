@@ -1,0 +1,469 @@
+body {
+    margin: 0;
+    background-color: #020e19;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+
+/* HEADER */
+
+.site-header {
+    background-color: #041321;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    padding: 15px 60px;
+    border-bottom: 1px solid #164b70;
+}
+
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+
+.logo {
+    width: 75px;
+}
+
+
+.brand-text h1 {
+    margin: 0;
+    font-size: 18px;
+}
+
+
+.brand-text p {
+    margin: 4px 0 0;
+    color: #8bdcff;
+    font-size: 12px;
+}
+
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+
+nav a:hover {
+    color: #22c4ff;
+}
+
+
+/* HERO */
+
+.hero {
+    min-height: 430px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    padding: 50px 60px;
+}
+
+
+.hero-background {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    left: 0;
+    top: 0;
+    z-index: 0;
+}
+
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 520px;
+}
+
+
+.eyebrow {
+    letter-spacing: 4px;
+    font-size: 12px;
+    color: #8bdcff;
+}
+
+
+.hero h2 {
+    font-size: 52px;
+    margin: 10px 0 5px;
+}
+
+
+.hero h2 span {
+    color: #22c4ff;
+}
+
+
+.hero h3 {
+    font-size: 24px;
+    margin-top: 0;
+}
+
+
+.hero p {
+    line-height: 1.6;
+}
+
+
+.hero-buttons {
+    margin-top: 25px;
+}
+
+
+/* BUTTONS */
+
+.button {
+    display: inline-block;
+    background-color: #22c4ff;
+    color: #02101c;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-weight: bold;
+    margin-right: 12px;
+}
+
+
+.button-outline {
+    background-color: transparent;
+    color: #22c4ff;
+    border: 2px solid #22c4ff;
+}
+
+
+/* GENERAL SECTIONS */
+
+.projects-section,
+.skills-section,
+.about-section,
+.learning-section,
+.contact-section {
+    padding: 45px 60px;
+    border-top: 1px solid #164b70;
+}
+
+
+.section-heading h2 {
+    font-size: 34px;
+    margin: 0;
+}
+
+
+.section-heading h2 span {
+    color: #22c4ff;
+}
+
+
+.section-heading p {
+    color: #b8c7d3;
+}
+
+
+/* PROJECTS */
+
+.projects-section {
+    background-image: url(images/projects-bg.png);
+    background-size: cover;
+    background-position: center;
+}
+
+
+.project-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+
+.project-card {
+    background-color: #08243a;
+    border: 1px solid #164b70;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+
+.project-card img {
+    width: 100%;
+    display: block;
+}
+
+
+.project-content {
+    padding: 20px;
+}
+
+
+/* SKILLS */
+
+.skills-section {
+    padding: 12px 50px 14px;
+
+    background-image:
+        linear-gradient(
+            to right,
+            #020e19 0%,
+            #020e19 35%,
+            rgba(2, 14, 25, 0.85) 50%,
+            rgba(2, 14, 25, 0.35) 100%
+        ),
+        url("images/cybersecurity.png");
+
+    background-size: cover;
+    background-position: right center;
+    background-repeat: no-repeat;
+}
+
+
+.skills-section .section-heading h2 {
+    font-size: 27px;
+    margin: 0;
+}
+
+
+.skills-section .section-heading p {
+    font-size: 11px;
+    margin: 3px 0 10px;
+}
+
+
+.skills-layout {
+    display: block;
+}
+
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 10px;
+    width: 66%;
+}
+
+
+/* EACH SKILL */
+
+.skill-card {
+    text-align: center;
+}
+
+
+/* BOX AROUND ICON ONLY */
+
+.icon-box {
+    width: 64px;
+    height: 64px;
+
+    margin: 0 auto 7px;
+
+    background-color: rgba(6, 26, 43, 0.88);
+
+    border: 1px solid #164b70;
+
+    border-radius: 7px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* ICON INSIDE BOX */
+
+.skill-icon {
+    width: 60px;
+    height: 60px;
+
+    object-fit: contain;
+
+    display: block;
+}
+
+
+.skill-card h3 {
+    font-size: 10px;
+    margin: 3px 0 2px;
+}
+
+
+.skill-card p {
+    font-size: 9px;
+    margin: 0;
+    color: #b8c7d3;
+}
+
+
+/* IMAGE PLACEHOLDERS */
+
+.image-placeholder {
+    min-height: 220px;
+    border: 2px dashed #164b70;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #8bdcff;
+    background-color: #061a2b;
+}
+
+
+/* ABOUT */
+
+.about-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr 2fr;
+    gap: 30px;
+    align-items: center;
+}
+
+
+.about-text {
+    line-height: 1.6;
+}
+
+
+/* CURRENT LEARNING */
+
+.learning-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px 50px;
+    margin-top: 25px;
+}
+
+
+.learning-item h3 {
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+
+.progress-bar {
+    height: 12px;
+    background-color: #08243a;
+    border: 1px solid #164b70;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+
+.progress {
+    height: 100%;
+    background-color: #22c4ff;
+}
+
+
+.progress-html {
+    width: 80%;
+}
+
+
+.progress-python {
+    width: 50%;
+}
+
+
+.progress-web {
+    width: 70%;
+}
+
+
+.progress-network {
+    width: 40%;
+}
+
+
+.progress-wdd {
+    width: 60%;
+}
+
+
+.progress-cyber {
+    width: 45%;
+}
+
+
+/* CONTACT */
+
+.contact-section form {
+    max-width: 700px;
+    display: grid;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+
+input,
+textarea {
+    background-color: #061a2b;
+    border: 1px solid #164b70;
+    color: white;
+    padding: 12px;
+    font-family: Arial;
+}
+
+
+textarea {
+    height: 120px;
+}
+
+
+button {
+    background-color: #22c4ff;
+    border: none;
+    padding: 12px;
+    font-weight: bold;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #041321;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 50px;
+    padding: 25px 60px;
+    border-top: 1px solid #164b70;
+}
+
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+
+.footer-brand img {
+    width: 65px;
+}
+
+
+.footer-brand h2 {
+    margin: 0;
+}
+
+
+.footer-brand p {
+    margin: 3px 0 0;
+    color: #b8c7d3;
+    font-size: 12px;
+}
+
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
