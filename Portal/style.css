@@ -467,3 +467,27 @@ footer {
     text-decoration: none;
     margin: 0 10px;
 }
+/* Fix About Me image sizes */
+.about-section img,
+.about-grid img,
+.about-content img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Keep images from expanding their grid columns */
+.about-section,
+.about-grid,
+.about-content {
+    min-width: 0;
+}
+
+.about-section > *,
+.about-grid > *,
+.about-content > * {
+    min-width: 0;
+}
+
