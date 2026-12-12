@@ -1,4 +1,4 @@
-body {
+﻿body {
     margin: 0;
     background-color: #020e19;
     color: white;
@@ -467,45 +467,68 @@ footer {
     text-decoration: none;
     margin: 0 10px;
 }
-/* Fix About Me image sizes */
-.about-section img,
-.about-grid img,
-.about-content img {
+
+/* ABOUT ME - FINAL IMAGE LAYOUT */
+
+.about-layout {
+    grid-template-columns: 1fr 1.5fr 2fr;
+    align-items: center;
+}
+
+.about-photo,
+.about-text,
+.journey-visual {
+    min-width: 0;
+}
+
+.about-photo .image-placeholder,
+.journey-visual .image-placeholder {
+    width: 100%;
+    height: 220px;
+    min-height: 0;
+    padding: 0;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #061625;
+    border: 1px solid #164b70;
+    border-radius: 12px;
+}
+
+/* Show entire portrait */
+.about-photo img {
     display: block;
     width: 100%;
-    height: 220px;
-    object-fit: cover;
-    border-radius: 10px;
-}
-
-/* Keep images from expanding their grid columns */
-.about-section,
-.about-grid,
-.about-content {
-    min-width: 0;
-}
-
-.about-section > *,
-.about-grid > *,
-.about-content > * {
-    min-width: 0;
-}
-
-
-/* About Me photo */
-img[src*="about-photo.png"] {
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
-    object-position: center 15%;
-}
-
-/* Journey image - show the entire design */
-img[src*="journey-map.png"] {
-    width: 100%;
-    height: 220px;
+    height: 100%;
     object-fit: contain;
     object-position: center;
-    background: #061625;
+}
+
+/* Show entire journey image */
+.journey-visual img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+}
+
+/* Responsive layout */
+@media (max-width: 900px) {
+    .about-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .about-photo .image-placeholder,
+    .journey-visual .image-placeholder {
+        height: auto;
+        min-height: 220px;
+    }
+
+    .about-photo img,
+    .journey-visual img {
+        height: auto;
+    }
 }
 
