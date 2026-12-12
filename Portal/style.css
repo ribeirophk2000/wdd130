@@ -491,3 +491,21 @@ footer {
     min-width: 0;
 }
 
+
+/* About Me photo */
+img[src*="about-photo.png"] {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    object-position: center 15%;
+}
+
+/* Journey image - show the entire design */
+img[src*="journey-map.png"] {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    object-position: center;
+    background: #061625;
+}
+
