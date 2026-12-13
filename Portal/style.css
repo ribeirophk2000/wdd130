@@ -527,3 +527,28 @@ footer {
     }
 }
 
+
+/* ABOUT ME - BORDER DIRECTLY ON IMAGES */
+
+.about-photo .image-placeholder,
+.journey-visual .image-placeholder {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    padding: 0;
+    border: none;
+    background: transparent;
+    overflow: visible;
+    display: block;
+}
+
+.about-photo img,
+.journey-visual img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border: 1px solid #164b70;
+    border-radius: 12px;
+}
+
