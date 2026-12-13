@@ -468,10 +468,13 @@ footer {
     margin: 0 10px;
 }
 
-/* ABOUT ME - FINAL IMAGE LAYOUT */
+
+/* ABOUT ME - CLEAN IMAGE LAYOUT */
 
 .about-layout {
+    display: grid;
     grid-template-columns: 1fr 1.5fr 2fr;
+    gap: 30px;
     align-items: center;
 }
 
@@ -484,51 +487,43 @@ footer {
 .about-photo .image-placeholder,
 .journey-visual .image-placeholder {
     width: 100%;
-    height: 220px;
     min-height: 0;
+    height: auto;
     padding: 0;
+    border: none;
+    background: transparent;
     overflow: hidden;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: #061625;
-    border: 1px solid #164b70;
-    border-radius: 12px;
+    display: block;
 }
 
-/* Show entire portrait */
 .about-photo img {
     display: block;
     width: 100%;
-    height: 100%;
-    object-fit: contain;
-    object-position: center;
+    height: 220px;
+    object-fit: cover;
+    object-position: center 20%;
+    border-radius: 12px;
 }
 
-/* Show entire journey image */
 .journey-visual img {
     display: block;
     width: 100%;
-    height: 100%;
+    height: auto;
     object-fit: contain;
-    object-position: center;
+    border-radius: 12px;
 }
 
-/* Responsive layout */
 @media (max-width: 900px) {
     .about-layout {
         grid-template-columns: 1fr;
     }
 
-    .about-photo .image-placeholder,
-    .journey-visual .image-placeholder {
-        height: auto;
-        min-height: 220px;
+    .about-photo img {
+        max-width: 350px;
     }
 
-    .about-photo img,
     .journey-visual img {
-        height: auto;
+        width: 100%;
     }
 }
 
